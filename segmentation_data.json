@@ -1,0 +1,1867 @@
+{
+  "stats": {
+    "total_customers": 200,
+    "avg_age": 40.1,
+    "avg_income": 57.0,
+    "avg_spending": 51.5,
+    "gender_split": {
+      "Female": 109,
+      "Male": 91
+    },
+    "age_groups": {
+      "18-30": 59,
+      "30-45": 65,
+      "45-60": 52,
+      "60+": 24
+    }
+  },
+  "cluster_summary": [
+    {
+      "cluster": 0,
+      "label": "Impulsive Spenders",
+      "color": "#E74C3C",
+      "count": 38,
+      "avg_age": 42.1,
+      "avg_income": 92.1,
+      "avg_score": 17.4
+    },
+    {
+      "cluster": 1,
+      "label": "Standard Customers",
+      "color": "#3498DB",
+      "count": 50,
+      "avg_age": 44.5,
+      "avg_income": 31.8,
+      "avg_score": 20.0
+    },
+    {
+      "cluster": 2,
+      "label": "Careful Spenders",
+      "color": "#2ECC71",
+      "count": 39,
+      "avg_age": 36.0,
+      "avg_income": 61.3,
+      "avg_score": 71.1
+    },
+    {
+      "cluster": 3,
+      "label": "Target Customers",
+      "color": "#9B59B6",
+      "count": 43,
+      "avg_age": 36.7,
+      "avg_income": 25.9,
+      "avg_score": 78.8
+    },
+    {
+      "cluster": 4,
+      "label": "Sensible Customers",
+      "color": "#F39C12",
+      "count": 30,
+      "avg_age": 40.4,
+      "avg_income": 93.6,
+      "avg_score": 82.6
+    }
+  ],
+  "customers": [
+    {
+      "CustomerID": "C0001",
+      "Gender": "Female",
+      "Age": 65,
+      "Annual Income": 95.8,
+      "Spending Score": 4.6,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0002",
+      "Gender": "Male",
+      "Age": 24,
+      "Annual Income": 60.2,
+      "Spending Score": 70.3,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0003",
+      "Gender": "Female",
+      "Age": 47,
+      "Annual Income": 39.3,
+      "Spending Score": 1.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0004",
+      "Gender": "Male",
+      "Age": 26,
+      "Annual Income": 60.8,
+      "Spending Score": 69.3,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0005",
+      "Gender": "Female",
+      "Age": 21,
+      "Annual Income": 84.8,
+      "Spending Score": 1.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0006",
+      "Gender": "Male",
+      "Age": 21,
+      "Annual Income": 57.9,
+      "Spending Score": 64.2,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0007",
+      "Gender": "Male",
+      "Age": 60,
+      "Annual Income": 100.8,
+      "Spending Score": 1.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0008",
+      "Gender": "Male",
+      "Age": 42,
+      "Annual Income": 45.3,
+      "Spending Score": 49.1,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0009",
+      "Gender": "Male",
+      "Age": 47,
+      "Annual Income": 15.3,
+      "Spending Score": 35.2,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0010",
+      "Gender": "Male",
+      "Age": 30,
+      "Annual Income": 60.6,
+      "Spending Score": 89.4,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0011",
+      "Gender": "Male",
+      "Age": 56,
+      "Annual Income": 30.1,
+      "Spending Score": 86.9,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0012",
+      "Gender": "Female",
+      "Age": 18,
+      "Annual Income": 60.0,
+      "Spending Score": 100.0,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0013",
+      "Gender": "Male",
+      "Age": 44,
+      "Annual Income": 88.9,
+      "Spending Score": 11.3,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0014",
+      "Gender": "Male",
+      "Age": 25,
+      "Annual Income": 19.2,
+      "Spending Score": 95.7,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0015",
+      "Gender": "Female",
+      "Age": 51,
+      "Annual Income": 15.0,
+      "Spending Score": 67.8,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0016",
+      "Gender": "Female",
+      "Age": 22,
+      "Annual Income": 94.7,
+      "Spending Score": 58.2,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0017",
+      "Gender": "Male",
+      "Age": 34,
+      "Annual Income": 28.8,
+      "Spending Score": 70.6,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0018",
+      "Gender": "Female",
+      "Age": 55,
+      "Annual Income": 99.6,
+      "Spending Score": 36.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0019",
+      "Gender": "Female",
+      "Age": 20,
+      "Annual Income": 53.7,
+      "Spending Score": 88.8,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0020",
+      "Gender": "Male",
+      "Age": 36,
+      "Annual Income": 85.2,
+      "Spending Score": 94.7,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0021",
+      "Gender": "Female",
+      "Age": 20,
+      "Annual Income": 49.9,
+      "Spending Score": 18.1,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0022",
+      "Gender": "Female",
+      "Age": 61,
+      "Annual Income": 23.2,
+      "Spending Score": 14.6,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0023",
+      "Gender": "Male",
+      "Age": 26,
+      "Annual Income": 46.0,
+      "Spending Score": 72.5,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0024",
+      "Gender": "Male",
+      "Age": 69,
+      "Annual Income": 111.6,
+      "Spending Score": 1.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0025",
+      "Gender": "Female",
+      "Age": 49,
+      "Annual Income": 55.8,
+      "Spending Score": 67.7,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0026",
+      "Gender": "Female",
+      "Age": 54,
+      "Annual Income": 81.7,
+      "Spending Score": 65.4,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0027",
+      "Gender": "Female",
+      "Age": 28,
+      "Annual Income": 42.2,
+      "Spending Score": 76.5,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0028",
+      "Gender": "Female",
+      "Age": 28,
+      "Annual Income": 90.6,
+      "Spending Score": 20.1,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0029",
+      "Gender": "Female",
+      "Age": 39,
+      "Annual Income": 80.9,
+      "Spending Score": 35.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0030",
+      "Gender": "Female",
+      "Age": 31,
+      "Annual Income": 37.0,
+      "Spending Score": 100.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0031",
+      "Gender": "Female",
+      "Age": 47,
+      "Annual Income": 54.8,
+      "Spending Score": 68.4,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0032",
+      "Gender": "Female",
+      "Age": 56,
+      "Annual Income": 51.3,
+      "Spending Score": 14.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0033",
+      "Gender": "Female",
+      "Age": 55,
+      "Annual Income": 49.3,
+      "Spending Score": 3.2,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0034",
+      "Gender": "Female",
+      "Age": 24,
+      "Annual Income": 15.3,
+      "Spending Score": 87.3,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0035",
+      "Gender": "Female",
+      "Age": 44,
+      "Annual Income": 108.7,
+      "Spending Score": 1.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0036",
+      "Gender": "Female",
+      "Age": 25,
+      "Annual Income": 33.0,
+      "Spending Score": 80.6,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0037",
+      "Gender": "Male",
+      "Age": 25,
+      "Annual Income": 50.9,
+      "Spending Score": 70.3,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0038",
+      "Gender": "Female",
+      "Age": 41,
+      "Annual Income": 76.5,
+      "Spending Score": 70.6,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0039",
+      "Gender": "Female",
+      "Age": 34,
+      "Annual Income": 71.3,
+      "Spending Score": 66.5,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0040",
+      "Gender": "Female",
+      "Age": 53,
+      "Annual Income": 24.9,
+      "Spending Score": 44.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0041",
+      "Gender": "Female",
+      "Age": 18,
+      "Annual Income": 26.9,
+      "Spending Score": 1.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0042",
+      "Gender": "Female",
+      "Age": 35,
+      "Annual Income": 98.8,
+      "Spending Score": 85.0,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0043",
+      "Gender": "Male",
+      "Age": 41,
+      "Annual Income": 16.6,
+      "Spending Score": 59.5,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0044",
+      "Gender": "Male",
+      "Age": 26,
+      "Annual Income": 32.9,
+      "Spending Score": 78.8,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0045",
+      "Gender": "Male",
+      "Age": 37,
+      "Annual Income": 87.7,
+      "Spending Score": 16.2,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0046",
+      "Gender": "Male",
+      "Age": 24,
+      "Annual Income": 15.0,
+      "Spending Score": 100.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0047",
+      "Gender": "Male",
+      "Age": 51,
+      "Annual Income": 95.1,
+      "Spending Score": 27.1,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0048",
+      "Gender": "Female",
+      "Age": 18,
+      "Annual Income": 92.7,
+      "Spending Score": 9.2,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0049",
+      "Gender": "Male",
+      "Age": 27,
+      "Annual Income": 25.8,
+      "Spending Score": 91.8,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0050",
+      "Gender": "Female",
+      "Age": 29,
+      "Annual Income": 119.1,
+      "Spending Score": 92.9,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0051",
+      "Gender": "Male",
+      "Age": 19,
+      "Annual Income": 15.0,
+      "Spending Score": 30.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0052",
+      "Gender": "Female",
+      "Age": 29,
+      "Annual Income": 15.0,
+      "Spending Score": 12.2,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0053",
+      "Gender": "Male",
+      "Age": 46,
+      "Annual Income": 105.2,
+      "Spending Score": 90.3,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0054",
+      "Gender": "Male",
+      "Age": 46,
+      "Annual Income": 60.9,
+      "Spending Score": 50.7,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0055",
+      "Gender": "Female",
+      "Age": 24,
+      "Annual Income": 110.6,
+      "Spending Score": 25.8,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0056",
+      "Gender": "Female",
+      "Age": 33,
+      "Annual Income": 100.0,
+      "Spending Score": 1.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0057",
+      "Gender": "Male",
+      "Age": 23,
+      "Annual Income": 18.7,
+      "Spending Score": 22.2,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0058",
+      "Gender": "Female",
+      "Age": 25,
+      "Annual Income": 90.9,
+      "Spending Score": 68.1,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0059",
+      "Gender": "Male",
+      "Age": 25,
+      "Annual Income": 27.0,
+      "Spending Score": 17.7,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0060",
+      "Gender": "Male",
+      "Age": 69,
+      "Annual Income": 50.7,
+      "Spending Score": 6.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0061",
+      "Gender": "Female",
+      "Age": 39,
+      "Annual Income": 87.9,
+      "Spending Score": 42.9,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0062",
+      "Gender": "Female",
+      "Age": 37,
+      "Annual Income": 71.8,
+      "Spending Score": 52.1,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0063",
+      "Gender": "Male",
+      "Age": 23,
+      "Annual Income": 28.6,
+      "Spending Score": 75.7,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0064",
+      "Gender": "Female",
+      "Age": 41,
+      "Annual Income": 57.1,
+      "Spending Score": 28.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0065",
+      "Gender": "Female",
+      "Age": 35,
+      "Annual Income": 59.5,
+      "Spending Score": 68.7,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0066",
+      "Gender": "Female",
+      "Age": 27,
+      "Annual Income": 28.8,
+      "Spending Score": 94.7,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0067",
+      "Gender": "Male",
+      "Age": 24,
+      "Annual Income": 78.3,
+      "Spending Score": 100.0,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0068",
+      "Gender": "Male",
+      "Age": 62,
+      "Annual Income": 15.0,
+      "Spending Score": 1.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0069",
+      "Gender": "Female",
+      "Age": 56,
+      "Annual Income": 68.0,
+      "Spending Score": 38.7,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0070",
+      "Gender": "Female",
+      "Age": 41,
+      "Annual Income": 15.0,
+      "Spending Score": 24.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0071",
+      "Gender": "Female",
+      "Age": 21,
+      "Annual Income": 28.4,
+      "Spending Score": 80.5,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0072",
+      "Gender": "Male",
+      "Age": 59,
+      "Annual Income": 91.7,
+      "Spending Score": 82.1,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0073",
+      "Gender": "Female",
+      "Age": 37,
+      "Annual Income": 79.0,
+      "Spending Score": 4.8,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0074",
+      "Gender": "Female",
+      "Age": 53,
+      "Annual Income": 66.4,
+      "Spending Score": 32.6,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0075",
+      "Gender": "Male",
+      "Age": 59,
+      "Annual Income": 53.5,
+      "Spending Score": 29.2,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0076",
+      "Gender": "Male",
+      "Age": 40,
+      "Annual Income": 46.3,
+      "Spending Score": 81.0,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0077",
+      "Gender": "Female",
+      "Age": 24,
+      "Annual Income": 103.2,
+      "Spending Score": 5.6,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0078",
+      "Gender": "Female",
+      "Age": 29,
+      "Annual Income": 39.4,
+      "Spending Score": 71.6,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0079",
+      "Gender": "Male",
+      "Age": 21,
+      "Annual Income": 15.0,
+      "Spending Score": 67.8,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0080",
+      "Gender": "Male",
+      "Age": 42,
+      "Annual Income": 28.5,
+      "Spending Score": 100.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0081",
+      "Gender": "Male",
+      "Age": 48,
+      "Annual Income": 79.7,
+      "Spending Score": 74.5,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0082",
+      "Gender": "Male",
+      "Age": 45,
+      "Annual Income": 23.2,
+      "Spending Score": 12.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0083",
+      "Gender": "Female",
+      "Age": 39,
+      "Annual Income": 32.8,
+      "Spending Score": 40.4,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0084",
+      "Gender": "Female",
+      "Age": 33,
+      "Annual Income": 24.5,
+      "Spending Score": 64.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0085",
+      "Gender": "Male",
+      "Age": 40,
+      "Annual Income": 59.1,
+      "Spending Score": 21.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0086",
+      "Gender": "Female",
+      "Age": 22,
+      "Annual Income": 101.9,
+      "Spending Score": 80.9,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0087",
+      "Gender": "Female",
+      "Age": 34,
+      "Annual Income": 43.1,
+      "Spending Score": 15.8,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0088",
+      "Gender": "Female",
+      "Age": 26,
+      "Annual Income": 100.6,
+      "Spending Score": 75.1,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0089",
+      "Gender": "Female",
+      "Age": 41,
+      "Annual Income": 89.5,
+      "Spending Score": 95.1,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0090",
+      "Gender": "Male",
+      "Age": 50,
+      "Annual Income": 50.1,
+      "Spending Score": 26.4,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0091",
+      "Gender": "Male",
+      "Age": 19,
+      "Annual Income": 21.7,
+      "Spending Score": 15.8,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0092",
+      "Gender": "Female",
+      "Age": 36,
+      "Annual Income": 18.2,
+      "Spending Score": 75.9,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0093",
+      "Gender": "Female",
+      "Age": 32,
+      "Annual Income": 78.9,
+      "Spending Score": 30.8,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0094",
+      "Gender": "Male",
+      "Age": 64,
+      "Annual Income": 31.5,
+      "Spending Score": 98.8,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0095",
+      "Gender": "Female",
+      "Age": 39,
+      "Annual Income": 28.5,
+      "Spending Score": 25.4,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0096",
+      "Gender": "Female",
+      "Age": 33,
+      "Annual Income": 33.1,
+      "Spending Score": 17.1,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0097",
+      "Gender": "Male",
+      "Age": 43,
+      "Annual Income": 94.1,
+      "Spending Score": 45.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0098",
+      "Gender": "Female",
+      "Age": 41,
+      "Annual Income": 21.8,
+      "Spending Score": 60.3,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0099",
+      "Gender": "Female",
+      "Age": 20,
+      "Annual Income": 21.1,
+      "Spending Score": 61.6,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0100",
+      "Gender": "Female",
+      "Age": 60,
+      "Annual Income": 80.1,
+      "Spending Score": 87.0,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0101",
+      "Gender": "Male",
+      "Age": 51,
+      "Annual Income": 74.9,
+      "Spending Score": 92.2,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0102",
+      "Gender": "Female",
+      "Age": 28,
+      "Annual Income": 71.8,
+      "Spending Score": 21.3,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0103",
+      "Gender": "Female",
+      "Age": 27,
+      "Annual Income": 15.0,
+      "Spending Score": 100.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0104",
+      "Gender": "Female",
+      "Age": 51,
+      "Annual Income": 120.0,
+      "Spending Score": 72.9,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0105",
+      "Gender": "Female",
+      "Age": 36,
+      "Annual Income": 88.8,
+      "Spending Score": 1.0,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0106",
+      "Gender": "Female",
+      "Age": 37,
+      "Annual Income": 64.4,
+      "Spending Score": 67.8,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0107",
+      "Gender": "Female",
+      "Age": 19,
+      "Annual Income": 89.2,
+      "Spending Score": 70.6,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0108",
+      "Gender": "Female",
+      "Age": 29,
+      "Annual Income": 46.4,
+      "Spending Score": 12.1,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0109",
+      "Gender": "Female",
+      "Age": 19,
+      "Annual Income": 48.9,
+      "Spending Score": 85.6,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0110",
+      "Gender": "Male",
+      "Age": 38,
+      "Annual Income": 34.0,
+      "Spending Score": 59.4,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0111",
+      "Gender": "Male",
+      "Age": 29,
+      "Annual Income": 114.2,
+      "Spending Score": 95.2,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0112",
+      "Gender": "Male",
+      "Age": 25,
+      "Annual Income": 70.4,
+      "Spending Score": 66.3,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0113",
+      "Gender": "Female",
+      "Age": 27,
+      "Annual Income": 107.7,
+      "Spending Score": 18.2,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0114",
+      "Gender": "Male",
+      "Age": 57,
+      "Annual Income": 48.0,
+      "Spending Score": 40.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0115",
+      "Gender": "Female",
+      "Age": 30,
+      "Annual Income": 46.8,
+      "Spending Score": 14.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0116",
+      "Gender": "Male",
+      "Age": 29,
+      "Annual Income": 79.7,
+      "Spending Score": 24.2,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0117",
+      "Gender": "Female",
+      "Age": 53,
+      "Annual Income": 51.1,
+      "Spending Score": 64.9,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0118",
+      "Gender": "Female",
+      "Age": 30,
+      "Annual Income": 112.6,
+      "Spending Score": 18.7,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0119",
+      "Gender": "Female",
+      "Age": 54,
+      "Annual Income": 84.2,
+      "Spending Score": 1.3,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0120",
+      "Gender": "Male",
+      "Age": 24,
+      "Annual Income": 118.9,
+      "Spending Score": 27.6,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0121",
+      "Gender": "Female",
+      "Age": 48,
+      "Annual Income": 120.0,
+      "Spending Score": 8.3,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0122",
+      "Gender": "Female",
+      "Age": 31,
+      "Annual Income": 29.2,
+      "Spending Score": 55.2,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0123",
+      "Gender": "Male",
+      "Age": 39,
+      "Annual Income": 71.9,
+      "Spending Score": 83.5,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0124",
+      "Gender": "Female",
+      "Age": 37,
+      "Annual Income": 16.6,
+      "Spending Score": 15.4,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0125",
+      "Gender": "Female",
+      "Age": 46,
+      "Annual Income": 63.1,
+      "Spending Score": 87.6,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0126",
+      "Gender": "Male",
+      "Age": 26,
+      "Annual Income": 22.2,
+      "Spending Score": 51.2,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0127",
+      "Gender": "Female",
+      "Age": 21,
+      "Annual Income": 81.9,
+      "Spending Score": 94.9,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0128",
+      "Gender": "Male",
+      "Age": 58,
+      "Annual Income": 29.7,
+      "Spending Score": 10.1,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0129",
+      "Gender": "Male",
+      "Age": 21,
+      "Annual Income": 45.2,
+      "Spending Score": 57.8,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0130",
+      "Gender": "Male",
+      "Age": 41,
+      "Annual Income": 70.9,
+      "Spending Score": 46.2,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0131",
+      "Gender": "Male",
+      "Age": 20,
+      "Annual Income": 86.0,
+      "Spending Score": 79.0,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0132",
+      "Gender": "Male",
+      "Age": 32,
+      "Annual Income": 15.0,
+      "Spending Score": 100.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0133",
+      "Gender": "Female",
+      "Age": 47,
+      "Annual Income": 53.1,
+      "Spending Score": 94.4,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0134",
+      "Gender": "Female",
+      "Age": 47,
+      "Annual Income": 21.6,
+      "Spending Score": 1.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0135",
+      "Gender": "Female",
+      "Age": 35,
+      "Annual Income": 63.0,
+      "Spending Score": 100.0,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0136",
+      "Gender": "Female",
+      "Age": 42,
+      "Annual Income": 34.3,
+      "Spending Score": 24.5,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0137",
+      "Gender": "Female",
+      "Age": 43,
+      "Annual Income": 98.6,
+      "Spending Score": 82.2,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0138",
+      "Gender": "Female",
+      "Age": 37,
+      "Annual Income": 106.5,
+      "Spending Score": 67.5,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0139",
+      "Gender": "Male",
+      "Age": 57,
+      "Annual Income": 102.5,
+      "Spending Score": 72.4,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0140",
+      "Gender": "Male",
+      "Age": 66,
+      "Annual Income": 97.1,
+      "Spending Score": 5.9,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0141",
+      "Gender": "Female",
+      "Age": 32,
+      "Annual Income": 72.6,
+      "Spending Score": 79.7,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0142",
+      "Gender": "Male",
+      "Age": 32,
+      "Annual Income": 31.6,
+      "Spending Score": 91.9,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0143",
+      "Gender": "Female",
+      "Age": 18,
+      "Annual Income": 64.9,
+      "Spending Score": 66.6,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0144",
+      "Gender": "Male",
+      "Age": 65,
+      "Annual Income": 21.8,
+      "Spending Score": 40.5,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0145",
+      "Gender": "Female",
+      "Age": 58,
+      "Annual Income": 32.3,
+      "Spending Score": 67.9,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0146",
+      "Gender": "Female",
+      "Age": 51,
+      "Annual Income": 18.6,
+      "Spending Score": 30.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0147",
+      "Gender": "Female",
+      "Age": 60,
+      "Annual Income": 107.0,
+      "Spending Score": 91.2,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0148",
+      "Gender": "Male",
+      "Age": 49,
+      "Annual Income": 29.8,
+      "Spending Score": 57.2,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0149",
+      "Gender": "Male",
+      "Age": 35,
+      "Annual Income": 84.6,
+      "Spending Score": 50.7,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0150",
+      "Gender": "Female",
+      "Age": 61,
+      "Annual Income": 76.3,
+      "Spending Score": 54.6,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0151",
+      "Gender": "Female",
+      "Age": 60,
+      "Annual Income": 97.4,
+      "Spending Score": 38.5,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0152",
+      "Gender": "Male",
+      "Age": 46,
+      "Annual Income": 31.5,
+      "Spending Score": 11.2,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0153",
+      "Gender": "Female",
+      "Age": 59,
+      "Annual Income": 15.0,
+      "Spending Score": 18.9,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0154",
+      "Gender": "Male",
+      "Age": 66,
+      "Annual Income": 15.3,
+      "Spending Score": 63.5,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0155",
+      "Gender": "Male",
+      "Age": 20,
+      "Annual Income": 67.1,
+      "Spending Score": 68.4,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0156",
+      "Gender": "Male",
+      "Age": 49,
+      "Annual Income": 15.0,
+      "Spending Score": 31.5,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0157",
+      "Gender": "Male",
+      "Age": 55,
+      "Annual Income": 42.5,
+      "Spending Score": 34.7,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0158",
+      "Gender": "Female",
+      "Age": 41,
+      "Annual Income": 37.4,
+      "Spending Score": 74.4,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0159",
+      "Gender": "Female",
+      "Age": 32,
+      "Annual Income": 39.3,
+      "Spending Score": 64.9,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0160",
+      "Gender": "Male",
+      "Age": 46,
+      "Annual Income": 38.7,
+      "Spending Score": 7.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0161",
+      "Gender": "Female",
+      "Age": 63,
+      "Annual Income": 74.2,
+      "Spending Score": 100.0,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0162",
+      "Gender": "Female",
+      "Age": 35,
+      "Annual Income": 106.5,
+      "Spending Score": 34.5,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0163",
+      "Gender": "Female",
+      "Age": 68,
+      "Annual Income": 52.4,
+      "Spending Score": 81.3,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0164",
+      "Gender": "Male",
+      "Age": 65,
+      "Annual Income": 38.4,
+      "Spending Score": 80.2,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0165",
+      "Gender": "Male",
+      "Age": 65,
+      "Annual Income": 24.0,
+      "Spending Score": 8.0,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0166",
+      "Gender": "Male",
+      "Age": 25,
+      "Annual Income": 30.0,
+      "Spending Score": 88.4,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0167",
+      "Gender": "Male",
+      "Age": 51,
+      "Annual Income": 99.3,
+      "Spending Score": 59.9,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0168",
+      "Gender": "Male",
+      "Age": 32,
+      "Annual Income": 54.4,
+      "Spending Score": 77.0,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0169",
+      "Gender": "Female",
+      "Age": 43,
+      "Annual Income": 23.8,
+      "Spending Score": 72.6,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0170",
+      "Gender": "Male",
+      "Age": 29,
+      "Annual Income": 75.2,
+      "Spending Score": 51.8,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0171",
+      "Gender": "Male",
+      "Age": 62,
+      "Annual Income": 15.0,
+      "Spending Score": 20.7,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0172",
+      "Gender": "Male",
+      "Age": 32,
+      "Annual Income": 33.1,
+      "Spending Score": 14.7,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0173",
+      "Gender": "Male",
+      "Age": 39,
+      "Annual Income": 21.0,
+      "Spending Score": 76.5,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0174",
+      "Gender": "Male",
+      "Age": 32,
+      "Annual Income": 15.0,
+      "Spending Score": 19.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0175",
+      "Gender": "Female",
+      "Age": 38,
+      "Annual Income": 63.5,
+      "Spending Score": 83.4,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0176",
+      "Gender": "Male",
+      "Age": 60,
+      "Annual Income": 76.5,
+      "Spending Score": 82.5,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0177",
+      "Gender": "Male",
+      "Age": 44,
+      "Annual Income": 95.3,
+      "Spending Score": 1.9,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0178",
+      "Gender": "Male",
+      "Age": 28,
+      "Annual Income": 27.9,
+      "Spending Score": 98.1,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0179",
+      "Gender": "Female",
+      "Age": 35,
+      "Annual Income": 79.2,
+      "Spending Score": 19.7,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0180",
+      "Gender": "Male",
+      "Age": 25,
+      "Annual Income": 15.0,
+      "Spending Score": 95.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0181",
+      "Gender": "Male",
+      "Age": 51,
+      "Annual Income": 22.1,
+      "Spending Score": 92.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0182",
+      "Gender": "Male",
+      "Age": 54,
+      "Annual Income": 30.6,
+      "Spending Score": 21.6,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0183",
+      "Gender": "Female",
+      "Age": 61,
+      "Annual Income": 35.7,
+      "Spending Score": 39.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0184",
+      "Gender": "Male",
+      "Age": 19,
+      "Annual Income": 34.3,
+      "Spending Score": 4.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0185",
+      "Gender": "Female",
+      "Age": 45,
+      "Annual Income": 45.2,
+      "Spending Score": 4.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0186",
+      "Gender": "Female",
+      "Age": 49,
+      "Annual Income": 53.6,
+      "Spending Score": 82.7,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0187",
+      "Gender": "Male",
+      "Age": 43,
+      "Annual Income": 86.6,
+      "Spending Score": 80.2,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0188",
+      "Gender": "Female",
+      "Age": 31,
+      "Annual Income": 71.8,
+      "Spending Score": 7.6,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0189",
+      "Gender": "Female",
+      "Age": 54,
+      "Annual Income": 63.0,
+      "Spending Score": 46.4,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0190",
+      "Gender": "Male",
+      "Age": 55,
+      "Annual Income": 42.1,
+      "Spending Score": 35.4,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0191",
+      "Gender": "Male",
+      "Age": 56,
+      "Annual Income": 78.6,
+      "Spending Score": 5.5,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0192",
+      "Gender": "Female",
+      "Age": 31,
+      "Annual Income": 88.6,
+      "Spending Score": 87.1,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0193",
+      "Gender": "Female",
+      "Age": 49,
+      "Annual Income": 103.3,
+      "Spending Score": 100.0,
+      "Cluster": 4,
+      "Segment": "Sensible Customers"
+    },
+    {
+      "CustomerID": "C0194",
+      "Gender": "Female",
+      "Age": 54,
+      "Annual Income": 21.1,
+      "Spending Score": 66.3,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0195",
+      "Gender": "Male",
+      "Age": 67,
+      "Annual Income": 17.2,
+      "Spending Score": 87.0,
+      "Cluster": 3,
+      "Segment": "Target Customers"
+    },
+    {
+      "CustomerID": "C0196",
+      "Gender": "Female",
+      "Age": 66,
+      "Annual Income": 92.2,
+      "Spending Score": 23.1,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    },
+    {
+      "CustomerID": "C0197",
+      "Gender": "Male",
+      "Age": 46,
+      "Annual Income": 20.2,
+      "Spending Score": 40.3,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0198",
+      "Gender": "Female",
+      "Age": 43,
+      "Annual Income": 70.0,
+      "Spending Score": 78.5,
+      "Cluster": 2,
+      "Segment": "Careful Spenders"
+    },
+    {
+      "CustomerID": "C0199",
+      "Gender": "Female",
+      "Age": 60,
+      "Annual Income": 29.5,
+      "Spending Score": 25.6,
+      "Cluster": 1,
+      "Segment": "Standard Customers"
+    },
+    {
+      "CustomerID": "C0200",
+      "Gender": "Male",
+      "Age": 58,
+      "Annual Income": 71.0,
+      "Spending Score": 14.4,
+      "Cluster": 0,
+      "Segment": "Impulsive Spenders"
+    }
+  ]
+}
